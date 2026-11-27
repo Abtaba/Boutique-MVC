@@ -1,0 +1,9 @@
+{
+    "name": "admin/boutique-mvc-main",
+    "autoload": {
+        "psr-4": {
+            "Admin\\BoutiqueMvcMain\\": "src/"
+        }
+    },
+    "require": {}
+}

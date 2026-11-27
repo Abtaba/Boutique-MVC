@@ -1,0 +1,44 @@
+body {
+    background-color: #fff;
+}
+
+.produit-img {
+    height: 160px;
+    background-color: #f7f9fc;
+    border-bottom: 1px solid #dde4f0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    text-align: center;
+    color: #222;
+}
+
+.produit-img .dot {
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #cfe0fb;
+}
+
+.produit-img .dot-top-left {
+    top: 12px;
+    left: 12px;
+}
+
+.produit-img .dot-bottom-right {
+    bottom: 12px;
+    right: 12px;
+}
+
+.card {
+    border-color: #dde4f0;
+}
+
+.list-group-item.active {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
